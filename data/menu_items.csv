@@ -1,0 +1,16 @@
+item_id,item_name,category,price,unit_cost
+1,Classic Bone Broth,Broth,6.5,1.6
+2,Spicy Mala Broth,Broth,7.5,2.1
+3,Tomato Broth,Broth,7.0,1.7
+4,Sliced Ribeye,Meat,14.0,6.9
+5,Pork Belly,Meat,11.0,4.1
+6,Lamb Shoulder,Meat,13.5,6.6
+7,Shrimp Plate,Seafood,13.0,6.2
+8,Fish Balls,Seafood,7.5,2.3
+9,Vegetable Platter,Vegetable,9.0,2.4
+10,Mushroom Trio,Vegetable,8.5,2.6
+11,Udon Noodles,Side,4.5,0.8
+12,Fried Rice,Side,8.0,1.9
+13,Milk Tea,Drink,5.5,1.1
+14,Draft Beer,Drink,6.5,1.7
+15,House Cocktail,Drink,12.0,3.0
